@@ -86,7 +86,7 @@ export function Header() {
             <ul className="mobile-menu__list">
               {nav.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href}>{item.label}</Link>
+                  <Link href={item.href} onClick={() => setOpen(false)}>{item.label}</Link>
                 </li>
               ))}
             </ul>

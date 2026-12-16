@@ -43,7 +43,7 @@ export function NatureBand() {
       <div className="nature__photo">
         <Image
           src={asset('/photos/pole.jpg')}
-          alt="Поле и лесополоса в Липецкой области на рассвете"
+          alt="Косуля на поле у леса"
           fill
           sizes="(max-width: 1023px) 100vw, 50vw"
           className="nature__img"
