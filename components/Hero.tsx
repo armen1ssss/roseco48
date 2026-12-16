@@ -6,9 +6,7 @@ import { company } from '@/lib/content';
 /**
  * Первый экран: фотография на всю ширину, текст поверх, затемнение.
  *
- * Кадр подобран под композицию: специалист отбирает пробу воды — работа,
- * а не постановочный портрет. Он стоит справа, текст занимает левую треть,
- * поэтому человек в кадре остаётся виден целиком.
+ * На первом экране — автомобиль лаборатории у водоёма.
  *
  * Затемнение постоянное, в CSS: если фото заменят, читаемость сохранится.
  * Без него белый текст на светлых участках воды и неба даёт 2–3:1 — ниже AA.
@@ -23,9 +21,10 @@ import { company } from '@/lib/content';
 export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
+      <div className="hero__visual">
       <Image
-        src={asset('/photos/hero.jpg')}
-        alt="Специалист лаборатории отбирает пробу воды из реки"
+        src={asset('/photos/roseco-field.jpg')}
+        alt="Автомобиль лаборатории РОСЭКО рядом с водоёмом"
         fill
         priority
         fetchPriority="high"
@@ -33,6 +32,7 @@ export function Hero() {
         className="hero__bg"
       />
       <div className="hero__scrim" aria-hidden="true" />
+      </div>
 
       <div className="container">
         <div className="hero__inner">

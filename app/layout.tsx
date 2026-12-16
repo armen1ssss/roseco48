@@ -50,10 +50,10 @@ export const metadata: Metadata = {
     // подпапка удвоится.
     images: [
       {
-        url: '/photos/hero.jpg',
-        width: 1672,
-        height: 941,
-        alt: 'Специалист лаборатории отбирает пробу воды',
+        url: '/photos/roseco-field.jpg',
+        width: 1920,
+        height: 1280,
+        alt: 'Автомобиль лаборатории РОСЭКО у водоёма',
       },
     ],
   },
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
 
 /** theme-color совпадает с фоном первого экрана: адресная строка не «светит» белым. */
 export const viewport: Viewport = {
-  themeColor: '#2E2718',
+  themeColor: '#172a20',
   width: 'device-width',
   initialScale: 1,
 };

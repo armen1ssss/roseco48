@@ -10,20 +10,16 @@ import { asset } from '@/lib/asset';
  * Ко всем шести пунктам есть фотография, поэтому заглушек в разметке нет.
  */
 const photos = [
-  { src: '/photos/lab-spectrometer.jpg', alt: 'Лаборант готовит пробу к анализу на спектрометре' },
-  { src: '/photos/lab-chromatograph.jpg', alt: 'Лаборант ставит виалу в автосамплер газового хроматографа' },
-  {
-    src: '/photos/sampling-site.jpg',
-    alt: 'Пробоотборник на телескопической штанге: отбор пробы воды с причала',
-  },
-  { src: '/photos/lab-balance.jpg', alt: 'Лаборант ставит бюкс на чашу аналитических весов в весовом зале' },
-  { src: '/photos/lab-prep.jpg', alt: 'Дозирование пробы воды пипеткой в лабораторную посуду' },
-  { src: '/photos/lab-instruments.jpg', alt: 'Аналитическое оборудование лаборатории на рабочих местах' },
+  { src: '/photos/roseco-analyzer.jpg', alt: 'Анализатор элементного состава в лаборатории' },
+  { src: '/photos/roseco-radiometers.jpg', alt: 'Радиометры на лабораторном столе' },
+  { src: '/photos/roseco-microscope.jpg', alt: 'Микроскоп в микробиологической лаборатории' },
+  { src: '/photos/roseco-chemistry.jpg', alt: 'Приборы и стеклянная посуда в химической лаборатории' },
+  { src: '/photos/roseco-reception.jpg', alt: 'Окно приёма проб в лаборатории' },
 ];
 
 const widePhoto = {
-  src: '/photos/lab-instruments.jpg',
-  alt: 'Общий вид лабораторного зала: приборы на рабочих местах',
+  src: '/photos/roseco-chemistry.jpg',
+  alt: 'Оборудование химической лаборатории',
 };
 
 /**
