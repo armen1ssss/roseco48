@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { CartLink } from './CartControls';
 import { LogoMark } from './LogoMark';
 import { company, nav } from '@/lib/content';
 
@@ -64,6 +65,7 @@ export function Header() {
           <span>звонок бесплатный · {company.hoursShort}</span>
         </a>
 
+        <CartLink />
         <a className="btn btn--primary btn--sm header__cta" href={company.phoneHref}>
           Позвонить
         </a>

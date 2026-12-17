@@ -38,15 +38,15 @@ export default function PricesPage() {
           lead="Считаем по показателям. Если нужного показателя в таблице нет — напишите, посчитаем отдельно: прайс покрывает основные работы, но не все."
           actions={
             <>
-              <Link className="btn btn--primary" href="/kontakty#zayavka">
-                Прислать список показателей
+              <Link className="btn btn--primary" href="/zayavka">
+                Оформить заявку
               </Link>
               <Link className="btn btn--ghost" href="/uslugi">
                 Все услуги
               </Link>
             </>
           }
-        />
+        ><p className="dispatch-note">Выберите показатели в прайсе. У нас свои машины — оперативно выезжаем на объект, сроки согласуем при обращении.</p></PageHead>
 
         <section className="section section--flush" aria-label="Прайс">
           <div className="container">

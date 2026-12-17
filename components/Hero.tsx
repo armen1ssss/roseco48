@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import { asset } from '@/lib/asset';
 import Link from 'next/link';
-import { company } from '@/lib/content';
 
 /**
  * Первый экран: фотография на всю ширину, текст поверх, затемнение.
@@ -42,14 +41,11 @@ export function Hero() {
           </h1>
 
           <p className="hero__lead">
-            Контролируем качество воды по графику. Пробы забирают на месте, протоколы приходят в срок — за пять лет
-            ни одной просрочки по договору.
+            Выберите услуги и отправьте заявку на расчёт. У нас собственные машины: оперативно выезжаем на объект, сроки согласуем заранее.
           </p>
 
           <div className="hero__actions">
-            <a className="btn btn--primary" href={company.phoneHref}>
-              Позвонить: {company.phoneFree}
-            </a>
+            <Link className="btn btn--primary" href="/uslugi">Выбрать услуги</Link>
             <Link className="btn btn--light" href="/ceny">
               Цены по показателям
             </Link>

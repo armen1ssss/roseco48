@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { company, mapPoint } from '@/lib/content';
 
 /**
@@ -18,11 +19,11 @@ export function Contacts({ id = 'zayavka' }: { id?: string }) {
         <div className="section-head">
           <p className="kicker">Контакты</p>
           <h2 className="h2" id={`${id}-title`}>
-            Позвоните — посчитаем стоимость
+            Оставьте заявку — рассчитаем стоимость
           </h2>
           <p className="lead">
             Скажите, что за объект и какие показатели нужны. Цену и срок назовём в разговоре, письменный расчёт
-            пришлём после него.
+            пришлём после него. У нас собственные машины — оперативно выезжаем на объект, срок согласуем заранее.
           </p>
         </div>
 
@@ -59,7 +60,8 @@ export function Contacts({ id = 'zayavka' }: { id?: string }) {
             </div>
 
             <div className="btn-row">
-              <a className="btn btn--primary" href={company.phoneHref}>
+              <Link className="btn btn--primary" href="/zayavka">Оформить заявку</Link>
+              <a className="btn btn--ghost" href={company.phoneHref}>
                 Позвонить: {company.phoneFree}
               </a>
               <a className="btn btn--ghost" href={`mailto:${company.email}`}>

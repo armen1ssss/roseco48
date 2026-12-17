@@ -1,3 +1,4 @@
+import { AddToCart } from '@/components/CartControls';
 import { priceDisclaimer, priceFactors, priceGroups } from '@/lib/prices';
 
 const rub = (value: number) => value.toLocaleString('ru-RU');
@@ -43,6 +44,7 @@ export function PriceTable() {
                   <th scope="col" style={{ textAlign: 'right' }}>
                     Цена, ₽
                   </th>
+                  <th scope="col">Выбор</th>
                 </tr>
               </thead>
               <tbody>
@@ -57,6 +59,7 @@ export function PriceTable() {
                       {item.priceNote ? `${item.priceNote} ` : ''}
                       {rub(item.price)}
                     </td>
+                    <td className="price__select"><AddToCart item={{ id: `price:${group.id}:${item.name}`, name: item.name, detail: `${group.title} · ${item.unit}` }} /></td>
                   </tr>
                 ))}
               </tbody>
