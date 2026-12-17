@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { AddToCart } from '@/components/CartControls';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { PageHead } from '@/components/PageHead';
@@ -54,15 +55,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           lead={service.lead}
           actions={
             <>
-              <Link className="btn btn--primary" href="#zayavka-usluga">
-                Рассчитать стоимость
-              </Link>
+              <AddToCart item={{ id: `service:${service.slug}`, name: service.title, detail: 'Направление услуг' }} />
+              <Link className="btn btn--primary" href="/zayavka">Оформить заявку</Link>
               <Link className="btn btn--ghost" href="/ceny">
                 Цены по показателям
               </Link>
             </>
           }
-        />
+        ><p className="dispatch-note">Свои машины — оперативно выезжаем на объект. Срок выезда согласуем с вами.</p></PageHead>
 
         <section className="section section--flush" aria-label="Что входит в работу">
           <div className="container">
@@ -145,17 +145,16 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <div className="section-head">
                 <p className="kicker">Связаться</p>
                 <h2 className="h2" id="zayavka-usluga-title">
-                  Позвоните — посчитаем стоимость
+                  Оставьте заявку — рассчитаем стоимость
                 </h2>
                 <p className="lead">
                   Скажите объект, список показателей и число точек. Цену и срок назовём в разговоре: для расчёта
-                  нужны детали, а их быстрее уточнить голосом.
+                  нужны детали. У нас свои машины, оперативно выезжаем на объект.
                 </p>
               </div>
               <div className="btn-row">
-                <a className="btn btn--primary" href={company.phoneHref}>
-                  Позвонить: {company.phoneFree}
-                </a>
+                <Link className="btn btn--primary" href="/zayavka">Перейти к заявке</Link>
+                <a className="btn btn--ghost" href={company.phoneHref}>Позвонить: {company.phoneFree}</a>
                 <a className="btn btn--ghost" href={`mailto:${company.email}`}>
                   Написать письмо
                 </a>
