@@ -13,7 +13,7 @@ function read(): CartItem[] {
     if (raw === null) return memory;
     const parsed: unknown = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
-    return parsed.filter((x): x is CartItem => x && typeof x.id === 'string' && typeof x.name === 'string' && (x.detail === undefined || typeof x.detail === 'string'));
+    return parsed.filter((x): x is CartItem => x && typeof x.id === 'string' && x.id.startsWith('price:') && typeof x.name === 'string' && (x.detail === undefined || typeof x.detail === 'string'));
   } catch { return memory; }
 }
 function save(items: CartItem[]) {
@@ -22,6 +22,7 @@ function save(items: CartItem[]) {
   window.dispatchEvent(new Event(EVENT));
 }
 export function addToCart(item: CartItem) {
+  if (!item.id.startsWith('price:')) return;
   const items = read();
   if (!items.some((entry) => entry.id === item.id)) save([...items, item]);
 }
