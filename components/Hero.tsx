@@ -35,10 +35,12 @@ export function Hero() {
 
       <div className="container">
         <div className="hero__inner">
+          <div className="hero__heading">
           <p className="hero__kicker">Испытательная лаборатория · Липецк</p>
           <h1 className="hero__title" id="hero-title">
             Экологические анализы воды, почвы и воздуха — от пробы до протокола
           </h1>
+          </div>
 
           <p className="hero__lead">
             Выберите услуги и отправьте заявку на расчёт. У нас собственные машины: оперативно выезжаем на объект, сроки согласуем заранее.

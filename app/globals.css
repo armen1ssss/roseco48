@@ -746,3 +746,15 @@ table { border-collapse: collapse; }
   .cart-list li .cart-remove { grid-column: 2; }
   .hero__bg { object-position: left center; }
 }
+
+/* На телефоне только заголовок находится на фотографии; описание и кнопки — под ней. */
+@media (max-width: 699px) {
+  .hero { --hero-photo-height: clamp(340px, 100vw, 430px); display: block; min-height: 0; }
+  .hero__visual { height: var(--hero-photo-height); bottom: auto; }
+  .hero__bg { object-position: 30% center; }
+  .hero__scrim { background: linear-gradient(180deg, rgba(8,25,15,0) 20%, rgba(8,25,15,.3) 50%, rgba(8,25,15,.88) 100%); }
+  .hero__inner { padding: 0 0 32px; }
+  .hero__heading { min-height: var(--hero-photo-height); display: flex; flex-direction: column; justify-content: flex-end; padding-block: 20px; }
+  .hero__title { font-size: clamp(27px, 7vw, 34px); line-height: 1.12; }
+  .hero__lead { margin-top: 22px; }
+}
