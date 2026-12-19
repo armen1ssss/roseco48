@@ -10,6 +10,6 @@ export function AddToCart({ item }: { item: CartItem }) {
 export function CartLink() {
   const items = useCart();
   return <Link className="cart-link" href="/zayavka" aria-label={`Заявка, выбрано позиций: ${items.length}`}>
-    <span aria-hidden="true">▣</span> Заявка{items.length > 0 && <span className="cart-count">{items.length}</span>}
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 4h2l2.2 10h10.9l2-7H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg><span>Заявка</span><span className="cart-count" aria-hidden="true">{items.length}</span>
   </Link>;
 }

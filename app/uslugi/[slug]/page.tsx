@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { AddToCart } from '@/components/CartControls';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { PageHead } from '@/components/PageHead';
@@ -55,7 +54,6 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           lead={service.lead}
           actions={
             <>
-              <AddToCart item={{ id: `service:${service.slug}`, name: service.title, detail: 'Направление услуг' }} />
               <Link className="btn btn--primary" href="/zayavka">Оформить заявку</Link>
               <Link className="btn btn--ghost" href="/ceny">
                 Цены по показателям

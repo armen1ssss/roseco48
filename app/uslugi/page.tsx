@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { AddToCart } from '@/components/CartControls';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { PageHead } from '@/components/PageHead';
@@ -54,7 +53,7 @@ export default function ServicesPage() {
           <div className="container">
             <div className="grid-3">
               {services.map((service) => (
-                <div className="service-choice" key={service.slug}><Link className="tile" href={`/uslugi/${service.slug}`}>
+                <Link className="tile" href={`/uslugi/${service.slug}`} key={service.slug}>
                   <span className="tile__icon" aria-hidden="true">
                     {service.icon}
                   </span>
@@ -62,7 +61,7 @@ export default function ServicesPage() {
                     <span className="tile__title">{service.title}</span>
                     <p>{service.lead}</p>
                   </span>
-                </Link><AddToCart item={{ id: `service:${service.slug}`, name: service.title, detail: 'Направление услуг' }} /></div>
+                </Link>
               ))}
             </div>
 
